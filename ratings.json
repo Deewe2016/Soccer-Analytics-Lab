@@ -1,6 +1,6 @@
 {
   "source": "World Football Elo Ratings (eloratings.net)",
-  "updatedAt": "2026-12-11T19:48:38.916610+00:00",
+  "updatedAt": "2026-12-12T18:30:56.467523+00:00",
   "teams": [
     {
       "team": "Spain",
@@ -143,7 +143,7 @@
     {
       "team": "United States",
       "code": "US",
-      "elo": 1810,
+      "elo": 1811,
       "rank": 24
     },
     {
@@ -167,7 +167,7 @@
     {
       "team": "Australia",
       "code": "AU",
-      "elo": 1772,
+      "elo": 1773,
       "rank": 28
     },
     {
@@ -329,7 +329,7 @@
     {
       "team": "Albania",
       "code": "AL",
-      "elo": 1650,
+      "elo": 1651,
       "rank": 55
     },
     {
@@ -347,7 +347,7 @@
     {
       "team": "Uzbekistan",
       "code": "UZ",
-      "elo": 1646,
+      "elo": 1645,
       "rank": 58
     },
     {
@@ -461,7 +461,7 @@
     {
       "team": "Montenegro",
       "code": "ME",
-      "elo": 1526,
+      "elo": 1525,
       "rank": 77
     },
     {
@@ -489,15 +489,15 @@
       "rank": 81
     },
     {
-      "team": "North Macedonia",
-      "code": "NM",
+      "team": "Guatemala",
+      "code": "GT",
       "elo": 1502,
       "rank": 82
     },
     {
-      "team": "Guatemala",
-      "code": "GT",
-      "elo": 1501,
+      "team": "North Macedonia",
+      "code": "NM",
+      "elo": 1502,
       "rank": 83
     },
     {
@@ -597,15 +597,15 @@
       "rank": 99
     },
     {
-      "team": "Kosovo",
-      "code": "KD",
+      "team": "Faroe Islands",
+      "code": "FO",
       "elo": 1423,
       "rank": 100
     },
     {
-      "team": "Faroe Islands",
-      "code": "FO",
-      "elo": 1422,
+      "team": "Kosovo",
+      "code": "KD",
+      "elo": 1423,
       "rank": 101
     },
     {
@@ -635,7 +635,7 @@
     {
       "team": "Gabon",
       "code": "GA",
-      "elo": 1396,
+      "elo": 1397,
       "rank": 106
     },
     {
@@ -663,14 +663,14 @@
       "rank": 110
     },
     {
-      "team": "Vietnam",
-      "code": "VN",
-      "elo": 1379,
+      "team": "Guinea-Bissau",
+      "code": "GW",
+      "elo": 1378,
       "rank": 111
     },
     {
-      "team": "Guinea-Bissau",
-      "code": "GW",
+      "team": "Vietnam",
+      "code": "VN",
       "elo": 1378,
       "rank": 112
     },
@@ -719,7 +719,7 @@
     {
       "team": "Luxembourg",
       "code": "LU",
-      "elo": 1351,
+      "elo": 1352,
       "rank": 120
     },
     {
@@ -905,7 +905,7 @@
     {
       "team": "Lithuania",
       "code": "LT",
-      "elo": 1282,
+      "elo": 1281,
       "rank": 151
     },
     {
@@ -965,7 +965,7 @@
     {
       "team": "Mayotte",
       "code": "YT",
-      "elo": 1217,
+      "elo": 1216,
       "rank": 161
     },
     {
@@ -1085,13 +1085,13 @@
     {
       "team": "Saint Lucia",
       "code": "LC",
-      "elo": 1127,
+      "elo": 1126,
       "rank": 181
     },
     {
       "team": "Seychelles",
       "code": "SC",
-      "elo": 1124,
+      "elo": 1123,
       "rank": 182
     },
     {
